@@ -9,7 +9,7 @@ export default class Constructor extends Component {
     console.log("It is Render..!!")
     return (
       <div>
-            <h2>This is construtor | in react js</h2>
+            <h2>This is construtor | Life Cycle Method</h2>
       </div>
     )
   }
