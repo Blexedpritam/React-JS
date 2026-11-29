@@ -1,6 +1,6 @@
 
 import './App.css'
-import ComponentsDidUpdate from './components/ComponentsDidUpdate'
+import PraticeComponentDidUpdate from './components/PraticeComponentDidUpdate'
 
 function App() {
   
@@ -8,7 +8,7 @@ function App() {
   return (
     <>
       <h1>Pratice React JS</h1>
-      <ComponentsDidUpdate/>
+      <PraticeComponentDidUpdate/>
     </>
   )
 }
