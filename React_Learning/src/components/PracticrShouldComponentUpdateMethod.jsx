@@ -49,8 +49,6 @@ export default PracticrShouldComponentUpdateMethod
 // This is hierarchy of life cycle method during functions updations..!!
 
 // This is Should Components Update Method 8
-// This is Should Components Update Method 8
-// PracticrShouldComponentUpdateMethod
 // Render Call ...!!
 // Render Call ...!!
 // ComponentDidUpdate Method Call.. 
