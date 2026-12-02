@@ -32,7 +32,7 @@ class GetSnapShotBeforeUpdate extends Component {
     return (
       <>
         <h2>Get Snap Shot Before Update | Life Cycle Method</h2>
-        <p>Hello... {this.props.data} </p>
+        <p>Data : {this.props.data} </p>
         <p>Count : {this.state.count}</p>
         <button onClick={() => {this.setState({count : this.state.count + 1})}}>
         Update for State

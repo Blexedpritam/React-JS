@@ -1,16 +1,18 @@
 
-import { useState } from 'react'
+// import { useState } from 'react'
 import './App.css'
-import GetSnapShotBeforeUpdate from './components/GetSnapShotBeforeUpdate'
+import ComponentWillUnmount from './components/ComponentWillUnmount'
+// import PracticeGetSnapShotBeforeUpdate from './components/PracticeGetSnapShotBeforeUpdate';
+
 function App() {
   
-  const [data, setData] = useState(0);
+  // const [data, setData] = useState(0);
   return (
     <>
       <h1>Pratice React JS</h1>
-      <GetSnapShotBeforeUpdate data={data}/>
-      <button onClick={() => setData(data + 10)}>Update for Props</button>
-      
+      {/* <PracticeGetSnapShotBeforeUpdate data={data}/> */}
+      {/* <button onClick={() => setData(data + 10)}>Update for Props</button> */}
+      <ComponentWillUnmount/>
     </>
   )
 }
