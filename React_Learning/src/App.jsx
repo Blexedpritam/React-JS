@@ -1,20 +1,16 @@
 
-// import { useState } from 'react'
+import { useState } from 'react'
 import './App.css'
-import UseEffectHooks from './components/UseEffectHooks'
-// import ComponentWillUnmount from './components/ComponentWillUnmount'
-// import PracticeGetSnapShotBeforeUpdate from './components/PracticeGetSnapShotBeforeUpdate';
+import UseEffectsWithProps from './components/UseEffectsWithProps'
+
 
 function App() {
-  
-  // const [data, setData] = useState(0);
+  const [count , setCount] = useState(0);
   return (
     <>
       <h1>Pratice React JS</h1>
-      {/* <PracticeGetSnapShotBeforeUpdate data={data}/> */}
-      {/* <button onClick={() => setData(data + 10)}>Update for Props</button> */}
-      {/* <ComponentWillUnmount/> */}
-      <UseEffectHooks/>
+      <UseEffectsWithProps data={count}/>
+      <button onClick={() => setCount(count + 1)}>Button </button>
     </>
   )
 }
