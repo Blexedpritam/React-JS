@@ -1,7 +1,8 @@
 
 // import { useState } from 'react'
 import './App.css'
-import ComponentWillUnmount from './components/ComponentWillUnmount'
+import UseEffectHooks from './components/UseEffectHooks'
+// import ComponentWillUnmount from './components/ComponentWillUnmount'
 // import PracticeGetSnapShotBeforeUpdate from './components/PracticeGetSnapShotBeforeUpdate';
 
 function App() {
@@ -12,7 +13,8 @@ function App() {
       <h1>Pratice React JS</h1>
       {/* <PracticeGetSnapShotBeforeUpdate data={data}/> */}
       {/* <button onClick={() => setData(data + 10)}>Update for Props</button> */}
-      <ComponentWillUnmount/>
+      {/* <ComponentWillUnmount/> */}
+      <UseEffectHooks/>
     </>
   )
 }
