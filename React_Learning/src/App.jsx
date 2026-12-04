@@ -1,13 +1,12 @@
 
 import './App.css'
-import UseEffectHookWithConditions from './components/useEffectHookWithConditions'
-
+import Pure from './components/Pure'
 
 function App() {
   return (
     <>
       <h1>Pratice React JS</h1>
-      <UseEffectHookWithConditions/>
+      <Pure/>
     </>
   )
 }
