@@ -1,6 +1,6 @@
 
 import './App.css'
-import PraticeUseMemoHooks from './components/PraticeUseMemoHooks'
+import UseCallBackHook from './components/UseCallBackHook'
 // import UseMemoHooks from './components/UseMemoHooks'
 
 function App() {
@@ -8,7 +8,7 @@ function App() {
     <>
       <h1>Pratice React JS</h1>
       {/* <UseMemoHooks/> */}
-      <PraticeUseMemoHooks/>
+      <UseCallBackHook/>
     </>
   )
 }
