@@ -1,12 +1,12 @@
 
 import './App.css'
-import ContextApiWithHooks from './components/ContextApiWithHooks'
+import ContextApiWithHooks2 from './components/pratice/ContextApiWithHooks2'
 
 function App() {
   return (
     <>
       <h1>Pratice React JS</h1>
-      <ContextApiWithHooks/>
+      <ContextApiWithHooks2/>
     </>
   )
 }
