@@ -1,14 +1,14 @@
 
 import './App.css'
-import ContextApiWithHooks2 from './components/pratice/ContextApiWithHooks2'
+import UseRefHooks from './components/UseRefHooks'
 
 function App() {
   return (
     <>
       <h1>Pratice React JS</h1>
-      <ContextApiWithHooks2/>
+      <UseRefHooks/>
     </>
-  )
-}
+  );
+};
 
-export default App
+export default App;
