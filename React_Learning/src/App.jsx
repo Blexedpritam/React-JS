@@ -1,12 +1,12 @@
 
 import './App.css'
-import UseRefHooks from './components/UseRefHooks'
+import Ref from './components/Ref';
 
 function App() {
   return (
     <>
       <h1>Pratice React JS</h1>
-      <UseRefHooks/>
+      <Ref/>
     </>
   );
 };
