@@ -1,12 +1,12 @@
 
 import './App.css'
-import Ref from './components/Ref';
+import ForwardRef from './components/ForwardRef';
 
 function App() {
   return (
     <>
       <h1>Pratice React JS</h1>
-      <Ref/>
+      <ForwardRef/>
     </>
   );
 };
