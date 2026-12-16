@@ -16,8 +16,12 @@ const ArrayListingWithMapFun = () => {
     const employyeInfo = [
         {name : "Pritam Kumar" , email : "pritam@example.com" , contact : 123456},
         {name : "Raju Kumar" , email : "raju@example.com" , contact : 897648},
+        {name : "Pritam Kumar" , email : "pritam@example.com" , contact : 123456},
         {name : "Prem Kumar" , email : "prem@example.com" , contact : 5449437 },
+        {name : "Pritam Kumar" , email : "pritam@example.com" , contact : 123456},
         {name : "Priyanka Kumar" , email : "priyanka@example.com" , contact : 2444845 },
+        {name : "Pritam Kumar" , email : "pritam@example.com" , contact : 123456},
+
     ]
 
 
@@ -48,12 +52,13 @@ const ArrayListingWithMapFun = () => {
                 </thead>
                 <tbody>
                    {
-                    employyeInfo.map((emp) =>
-                        <tr key={emp.email}>
+                    employyeInfo.map((emp, i) =>
+                        emp.name === "Pritam Kumar" ?
+                        <tr key={i}>
                             <td>{emp.name}</td>
                             <td>{emp.email}</td>
                             <td>{emp.contact}</td>
-                        </tr>
+                        </tr>:null
                     )
                    }
                 </tbody>
