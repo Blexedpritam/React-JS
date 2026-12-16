@@ -1,12 +1,12 @@
 
 import './App.css'
-import ForwardRef from './components/ForwardRef';
+import ArrayListingWithMapFun from './components/ArrayListingWithMapFun';
 
 function App() {
   return (
     <>
       <h1>Pratice React JS</h1>
-      <ForwardRef/>
+      <ArrayListingWithMapFun/>
     </>
   );
 };
